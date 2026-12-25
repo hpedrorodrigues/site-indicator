@@ -48,7 +48,7 @@
     "html-webpack-plugin": "^5.6.8",
     "prettier": "^3.10.1",
     "react-refresh": "^0.19.0",
-    "sass": "^1.108.2",
+    "sass": "^2.0.0",
     "sass-loader": "^17.1.0",
     "ssestream": "^1.1.0",
     "style-loader": "^4.0.0",
